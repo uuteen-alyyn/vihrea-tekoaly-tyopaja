@@ -16,6 +16,8 @@ Lisätietoja antaa: Santeri Leinonen (santeri.leinonen@vihreat.fi ; 044 980 7438
 
 - Mikä on Skilli?
 - Käynnistys-skilli ________ | Miten otan kaiken tämän käyttöön?
+- Brändikonsultti-skilli ___ | Kirkasta pääviesti ja erotu muista
+- Kehystäjä-skilli  ________ | Mistä kysymyksestä puhutaan ja millä sanoilla
 - Viestintä-skilli  ________ | Miten Claude tekisi parempia postauksia
 - Kampanjapäällikkö-skilli _ | Claudesta automaattinen sihteeri
 
@@ -50,6 +52,20 @@ Tulossa pian
 Claude-skill vaalikampanjan brändi- ja viestintätyöhön. Auttaa kirkastamaan ehdokkaan tai puolueen pääviestiä, erottumaan kilpailijoista (myös oman listan sisällä), tunnistamaan oikean äänestäjäheimon ja arvioimaan, tukeeko kampanjamateriaali haluttua mielikuvaa. Toimii suomeksi, yleisenä mille tahansa ehdokkaalle tai puolueelle. 
 
 **Käyttöönotto**: lataa tämä zip-tiedosto (https://github.com/uuteen-alyyn/vihrea-tekoaly-tyopaja/blob/main/poliittinen-brandikonsultti.zip). Kopioi kansio ~/.claude/skills/-hakemistoon (Claude Code) tai lataa zip claude.ai:n skill-asetuksista. Ohjeet README.md-tiedostossa.
+
+---
+
+## Poliittinen kehystäjä -skilli
+
+Claude-skill poliittisen viestin kehystämiseen. Kehystäminen on sen päättämistä, minkä kysymyksen yleisö kokee olevan ratkaistavana — mihin arvoon viesti nojaa ja millä sanoilla siitä puhutaan. Skillin tuotos ei ole ensisijaisesti teksti vaan **kehyspäätös**, ja teksti on sen johdannainen.
+
+**Mihin se sopii:** esseen, aloitteen tai tutkimustiedon muotoiluun poliittiseksi viestiksi; vastustajan haasteeseen vastaamiseen; lähestymistavan valintaan puheeseen tai kirjoitukseen; uuden kehyksen luomiseen keskusteluun, jossa vallitsevat kehykset eivät toimi; ja viestikärkien johtamiseen konkreettisiksi aihioiksi kampanjatiimille. Osaa myös suositella olemaan vastaamatta silloin, kun vastaaminen levittäisi haasteen.
+
+**Mihin se nojaa:** puolueeton ja järjestelmäriippumaton — ei edellytä MCP-yhteyksiä eikä muita skillejä. Skilli ei säilö sanastoa tai kannanottoja: jos käyttäjällä on viestintästrategia tai vakiintunut sanasto, se lukee ne; jos tietoa puuttuu, se kysyy eikä keksi. Faktoja ei päätellä, vaan tarkistamattomat kohdat merkitään näkyviin.
+
+Menetelmä perustuu kognitiivisen kielitieteen ja poliittisen psykologian tutkimusperinteeseen (Lakoff, Haidt, Westen) sekä *Kehystämisen oppaaseen*.
+
+**Käyttöönotto**: lataa tämä zip-tiedosto (https://github.com/uuteen-alyyn/vihrea-tekoaly-tyopaja/blob/main/poliittinen-kehystaja.zip). Kopioi kansio ~/.claude/skills/-hakemistoon (Claude Code) tai lataa zip claude.ai:n skill-asetuksista. Ohjeet README.md-tiedostossa.
 
 ---
 
@@ -200,4 +216,4 @@ Yksityiskohtaiset ohjeet ja vianetsintä: [Bufferin viralliset MCP-ohjeet](https
 
 ---
 
-*Päivitetty: 25.5.2026*
+*Päivitetty: 29.7.2026*
