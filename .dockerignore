@@ -1,0 +1,6 @@
+# Only the site and its nginx config belong in the image.
+.git
+.github
+.claude
+Dockerfile
+.dockerignore
